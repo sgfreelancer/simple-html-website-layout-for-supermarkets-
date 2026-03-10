@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshMart Supermarket</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#1b5e20;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1542838132-92c53300491e') center/cover;
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.product{
+    background:white;
+    padding:15px;
+    border-radius:5px;
+    text-align:center;
+    box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+.product img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+.offers{
+    background:#fff3e0;
+    padding:40px;
+    text-align:center;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FreshMart Supermarket</h1>
+<p>Your Daily Grocery Destination</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Offers</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Fresh Fruits, Vegetables & Groceries</h2>
+<p>Best quality products at affordable prices</p>
+</section>
+
+<div class="container">
+<h2 style="text-align:center;">Popular Products</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1574226516831-e1dff420e8f8">
+<h3>Fresh Apples</h3>
+<p>₹120 / Kg</p>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1582515073490-dc28a47d7c95">
+<h3>Organic Milk</h3>
+<p>₹60 / Litre</p>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1604908176997-4318f5b57a3b">
+<h3>Fresh Bread</h3>
+<p>₹40 / Pack</p>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc">
+<h3>Vegetable Pack</h3>
+<p>₹150</p>
+</div>
+
+</div>
+</div>
+
+<section class="offers">
+<h2>Special Offers</h2>
+<p>Buy 1 Get 1 Free on selected grocery items this weekend!</p>
+</section>
+
+<footer>
+<p>FreshMart Supermarket</p>
+<p>Phone: +91 98765 43210</p>
+<p>Email: info@freshmart.com</p>
+<p>© 2026 FreshMart Supermarket</p>
+</footer>
+
+</body>
+</html>
